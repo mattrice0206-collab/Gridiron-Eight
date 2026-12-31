@@ -18,12 +18,9 @@ The game checks for updates when it starts.
 ## Game modes
 
 - **High School Dynasty:** Kansas 8-man football with state playoffs and a mercy rule
-- **College Dynasty:** FBS, FCS, Division II and Division III, with rankings, bowls and playoffs
-- **NFL Coach Mode:** coach as head coach, offensive or defensive coordinator
-- **Pro Franchise:** run a pro club offline
-- **Player Career:** go from high school recruit to college and the pros
+- **Player Career:** go from high school recruit
 - **Exhibition:** pick teams, stadium, time of day and broadcast, or watch CPU vs CPU
-- **Online head-to-head (beta)**
+- **Local head-to-head**
 
 ## On the field
 
@@ -42,17 +39,12 @@ The game checks for updates when it starts.
 - Transfer portal, player development and morale
 - Coaching career ladder, job openings, job security and a CPU coaching carousel
 - Coach decisions, staff hiring and coordinator traits
-- Non-conference scheduling, guarantee games and conference moves
-- Playoff fields of 4, 8, 12 or 24 teams
 - Season awards, past champions and offseason reports
-- NFL draft, trades, salary cap and owner expectations
 
 ## Player career
 
 - Senior season, official visits and signing
 - Depth chart battles, practice work and talent upgrades
-- Life off the field: NIL deals, classes, relationships and a phone
-- Career gear bought with NIL earnings
 
 ## Media and broadcasts
 
