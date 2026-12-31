@@ -1,0 +1,50 @@
+FRIDAY NIGHT 8 / RBC27 CONVERSION — DISTRICT 5 FIRST PASS
+
+This project build's HIGH-SCHOOL data source is restricted to the five schools in
+the 2026-27 KSHSAA 8-Player Division I, District 5 assignment:
+
+1. Rock Hills — Grizzlies — Mankato
+2. Bennington — Badgers — Bennington
+3. Ell-Saline — Cardinals — Brookville
+4. Lincoln — Leopards — Lincoln
+5. Trego — Golden Eagles — WaKeeney
+
+Changes made in the project:
+- teams_by_state/ks_teams.csv now contains only these five teams.
+- divisions_by_state/ks_divisions.csv now contains only 8-Player Division I, District 5.
+- hs_teams.csv and divisions.csv are restricted to the same five-team district.
+- state-index.csv makes Kansas the only available state in the high-school state selector.
+- uniforms.csv has home, away, and alternate uniform presets for these five school IDs.
+
+Important: this is the first in-game HIGH-SCHOOL DATABASE pass. The original compiled
+Retro Bowl College simulation and its native college/NFL systems are not yet converted
+to eight-player gameplay or fully removed. That requires separate runtime/gameplay
+changes and must be tested in the actual game. No claim is made that the complete
+eight-player rules conversion is finished.
+
+Official assignment source:
+KSHSAA Football District Assignments 2026-27 (released 2025-10-15)
+https://www.kshsaa.org/public/football/pdf/FootballDistrictAssignments_26-27.pdf
+
+Team mascot/color references used:
+- Rock Hills: https://www.usd107.org/
+- Bennington: https://www.maxpreps.com/ks/bennington/bennington-bulldogs/
+- Ell-Saline: https://www.ellsaline.org/
+- Lincoln: https://www.prepsportswear.com/school/us/kansas/lincoln/lincoln-high-school-leopard
+- Trego: https://www.tregoeagles.com/
+
+FRIDAY NIGHT 8 — OFFENSIVE PERSONNEL PATCH (DEV PASS)
+
+The shared offensive formation runtime has now been patched to use an eight-player
+personnel layout: QB (slot 1), RB (slot 2), three offensive linemen (slots 3–5),
+and three wide receivers (slots 9–11). The prior five-lineman alignment was reduced
+to three, and the offensive route surface now uses three receiver slots. The
+runtime JavaScript passes Node syntax validation.
+
+Verification boundary: the recovered source does not expose a verified, complete
+native player-spawn/removal pipeline. This patch changes offensive formation and
+role assignment; it does NOT yet prove that the engine spawns only eight players,
+that slots 6–8 are removed from the active instance list, or that defensive
+personnel, blocking rules, field dimensions, clock/rules, and special teams are
+fully converted. Test in the actual game before treating this as a complete
+8-player gameplay conversion. The Kansas District 5 database restriction remains.

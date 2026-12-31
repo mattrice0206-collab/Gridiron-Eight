@@ -1,0 +1,23 @@
+FRIDAY NIGHT 8 — KANSAS-ONLY TEAM DATABASE BUILD
+
+TEAM-DATABASE SCOPE
+- The only remaining high-school teams are Rock Hills, Bennington, Ell-Saline,
+  Lincoln, and Trego in Kansas 8-Player Division I, District 5.
+- All other state high-school team and division CSVs are header-only.
+- Master high-school team/division tables contain only those five teams and
+  their one district.
+- State selector data contains Kansas only.
+- College, Division II, pro/NFL team catalogs and their roster/lookup tables
+  have been cleared of team entries.
+
+IMPORTANT LIMITATION
+This is a team-database cleanup, not a completed gameplay conversion. It does
+not change the compiled/native game simulation from 11-player to 8-player.
+The prior unsafe offensive runtime change is not included as a claim of a
+working 8-player engine. The native game may still contain hard-coded teams,
+players, or 11-player gameplay in compiled assets/runtime code. In-game testing
+is required before calling this a working 8-man game.
+
+BACKUP
+Keep an untouched copy of the original project and any saves before replacing
+files. This build removes team/roster data from the listed source catalogs.

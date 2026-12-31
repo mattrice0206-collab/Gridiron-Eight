@@ -1,0 +1,91 @@
+team_id,state_id,league_id,conf_id,school_name,city,mascot,classification,conference_region,primary_color_name,secondary_color_name,primary_hex,secondary_hex,color_verified
+8905,16,9,2002,Cherokee-Southeast,Cherokee,,8-Player Division I,KSHSAA 8-Player Division I District 1,Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+8906,16,9,2002,Erie,Erie,,8-Player Division I,KSHSAA 8-Player Division I District 1,Red,White,#C8102E,#FFFFFF,TRUE
+8907,16,9,2002,Howard-West Elk/Longton-Elk Valley,Howard,,8-Player Division I,KSHSAA 8-Player Division I District 1,Red,White,#C8102E,#FFFFFF,TRUE
+8908,16,9,2002,Oswego,Oswego,,8-Player Division I,KSHSAA 8-Player Division I District 1,Red,White,#C8102E,#FFFFFF,TRUE
+8909,16,9,2002,Yates Center,Yates Center,,8-Player Division I,KSHSAA 8-Player Division I District 1,Blue,White,#0033A0,#FFFFFF,TRUE
+8910,16,9,2003,Burden-Central,Burden,,8-Player Division I,KSHSAA 8-Player Division I District 2,Red,Columbia Blue,#C8102E,#9BCBEB,TRUE
+8911,16,9,2003,Dexter/Cedar Vale,Dexter,,8-Player Division I,KSHSAA 8-Player Division I District 2,Black,Gold,#111111,#FFB81C,TRUE
+8912,16,9,2003,Oxford,Oxford,,8-Player Division I,KSHSAA 8-Player Division I District 2,Red,Black,#C8102E,#111111,TRUE
+8913,16,9,2003,South Sumner (Caldwell/South Haven),Caldwell,,8-Player Division I,KSHSAA 8-Player Division I District 2,Blue,White,#0033A0,#FFFFFF,TRUE
+8914,16,9,2003,Udall,Udall,,8-Player Division I,KSHSAA 8-Player Division I District 2,Red,White,#C8102E,#FFFFFF,TRUE
+8915,16,9,2004,Allen-Northern Heights,Allen,,8-Player Division I,KSHSAA 8-Player Division I District 3,Black,White,#111111,#FFFFFF,TRUE
+8916,16,9,2004,Cottonwood Falls-Chase County,Cottonwood Falls,,8-Player Division I,KSHSAA 8-Player Division I District 3,Black,Red,#111111,#C8102E,TRUE
+8917,16,9,2004,Lyndon,Lyndon,,8-Player Division I,KSHSAA 8-Player Division I District 3,Orange,Black,#F26522,#111111,TRUE
+8918,16,9,2004,Pleasanton,Pleasanton,,8-Player Division I,KSHSAA 8-Player Division I District 3,Blue,White,#0033A0,#FFFFFF,TRUE
+8919,16,9,2004,Topeka-Cair Paravel,Topeka,,8-Player Division I,KSHSAA 8-Player Division I District 3,Navy,Gray,#0C2340,#8A8D8F,TRUE
+8920,16,9,2005,Canton-Galva,Canton,,8-Player Division I,KSHSAA 8-Player Division I District 4,Red,Blue,#C8102E,#0033A0,TRUE
+8921,16,9,2005,Clifton-Clyde,Clifton,,8-Player Division I,KSHSAA 8-Player Division I District 4,Red,Blue,#C8102E,#0033A0,TRUE
+8922,16,9,2005,Herington,Herington,,8-Player Division I,KSHSAA 8-Player Division I District 4,Orange,Maroon,#F26522,#6A1B2A,TRUE
+8923,16,9,2005,Solomon,Solomon,,8-Player Division I,KSHSAA 8-Player Division I District 4,Red,White,#C8102E,#FFFFFF,TRUE
+8924,16,9,2005,Washington County,Washington County,,8-Player Division I,KSHSAA 8-Player Division I District 4,Red,Black,#C8102E,#111111,TRUE
+8901,16,9,2001,Bennington,Bennington,Badgers,8-Player Division I,KSHSAA 8-Player Division I District 5,Black,Gold,#111111,#FFB81C,TRUE
+8902,16,9,2001,Ell-Saline,Brookville,Cardinals,8-Player Division I,KSHSAA 8-Player Division I District 5,Red,White,#C8102E,#FFFFFF,TRUE
+8903,16,9,2001,Lincoln,Lincoln,Leopards,8-Player Division I,KSHSAA 8-Player Division I District 5,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8900,16,9,2001,Rock Hills,Mankato,Grizzlies,8-Player Division I,KSHSAA 8-Player Division I District 5,Cardinal Red,Black,#8B1E2D,#111111,TRUE
+8904,16,9,2001,Trego,WaKeeney,Golden Eagles,8-Player Division I,KSHSAA 8-Player Division I District 5,Purple,Gold,#582C83,#FFD700,TRUE
+8925,16,9,2006,Atwood-Rawlins County,Atwood,,8-Player Division I,KSHSAA 8-Player Division I District 6,Black,Red,#111111,#C8102E,TRUE
+8926,16,9,2006,Hill City,Hill City,,8-Player Division I,KSHSAA 8-Player Division I District 6,Red,White,#C8102E,#FFFFFF,TRUE
+8927,16,9,2006,Hoxie,Hoxie,,8-Player Division I,KSHSAA 8-Player Division I District 6,Red,White,#C8102E,#FFFFFF,TRUE
+8928,16,9,2006,Oakley,Oakley,,8-Player Division I,KSHSAA 8-Player Division I District 6,Purple,White,#4F2683,#FFFFFF,TRUE
+8929,16,9,2006,Oberlin-Decatur Community,Oberlin,,8-Player Division I,KSHSAA 8-Player Division I District 6,Red,White,#C8102E,#FFFFFF,TRUE
+8930,16,9,2007,Central Plains,Central Plains,,8-Player Division I,KSHSAA 8-Player Division I District 7,Black,Silver,#111111,#A5ACAF,TRUE
+8931,16,9,2007,Greensburg-Kiowa County,Greensburg,,8-Player Division I,KSHSAA 8-Player Division I District 7,Burnt Orange,White,#BF5700,#FFFFFF,TRUE
+8932,16,9,2007,South Central,South Central,,8-Player Division I,KSHSAA 8-Player Division I District 7,Green,Black,#046A38,#111111,TRUE
+8933,16,9,2007,Spearville,Spearville,,8-Player Division I,KSHSAA 8-Player Division I District 7,Blue,White,#0033A0,#FFFFFF,TRUE
+8934,16,9,2007,St. John-Hudson,St. John,,8-Player Division I,KSHSAA 8-Player Division I District 7,Blue,White,#0033A0,#FFFFFF,TRUE
+8935,16,9,2008,Elkhart/Rolla,Elkhart,,8-Player Division I,KSHSAA 8-Player Division I District 8,Orange,Black,#F26522,#111111,TRUE
+8936,16,9,2008,Johnson-Stanton County,Johnson,,8-Player Division I,KSHSAA 8-Player Division I District 8,Maroon,Gold,#6A1B2A,#FFB81C,TRUE
+8937,16,9,2008,Leoti-Wichita County,Leoti,,8-Player Division I,KSHSAA 8-Player Division I District 8,Cardinal,Black,#8C1D40,#111111,TRUE
+8938,16,9,2008,Montezuma-South Gray,Montezuma,,8-Player Division I,KSHSAA 8-Player Division I District 8,Royal Blue,Black,#0033A0,#111111,TRUE
+8939,16,9,2008,Sublette,Sublette,,8-Player Division I,KSHSAA 8-Player Division I District 8,Scarlet,Gray,#BB0000,#8A8D8F,TRUE
+8940,16,10,2009,Colony-Crest,Colony,,8-Player Division II,KSHSAA 8-Player Division II District 1,Red,Blue,#C8102E,#0033A0,TRUE
+8941,16,10,2009,Madison/Hamilton,Madison,,8-Player Division II,KSHSAA 8-Player Division II District 1,Black,Gold,#111111,#FFB81C,TRUE
+8942,16,10,2009,Moran-Marmaton Valley,Moran,,8-Player Division II,KSHSAA 8-Player Division II District 1,Orange,Black,#F26522,#111111,TRUE
+8943,16,10,2009,Rosalia-Flinthills,Rosalia,,8-Player Division II,KSHSAA 8-Player Division II District 1,Red,Black,#C8102E,#111111,TRUE
+8944,16,10,2009,Sedan,Sedan,,8-Player Division II,KSHSAA 8-Player Division II District 1,Blue,White,#0033A0,#FFFFFF,TRUE
+8945,16,10,2009,St. Paul,St. Paul,,8-Player Division II,KSHSAA 8-Player Division II District 1,Maroon,Gold,#6A1B2A,#FFB81C,TRUE
+8946,16,10,2010,Argonia/Attica,Argonia,,8-Player Division II,KSHSAA 8-Player Division II District 2,Red,White,#C8102E,#FFFFFF,TRUE
+8947,16,10,2010,Cunningham,Cunningham,,8-Player Division II,KSHSAA 8-Player Division II District 2,Red,White,#C8102E,#FFFFFF,TRUE
+8948,16,10,2010,Hutchinson-Central Christian,Hutchinson,,8-Player Division II,KSHSAA 8-Player Division II District 2,Green,White,#046A38,#FFFFFF,TRUE
+8949,16,10,2010,Langdon-Fairfield,Langdon,,8-Player Division II,KSHSAA 8-Player Division II District 2,Black,Red,#111111,#C8102E,TRUE
+8950,16,10,2010,Norwich,Norwich,,8-Player Division II,KSHSAA 8-Player Division II District 2,Red,White,#C8102E,#FFFFFF,TRUE
+8951,16,10,2010,Pretty Prairie,Pretty Prairie,,8-Player Division II,KSHSAA 8-Player Division II District 2,Red,Blue,#C8102E,#0033A0,TRUE
+8952,16,10,2010,Wichita-The Independent School,Wichita,,8-Player Division II,KSHSAA 8-Player Division II District 2,Blue,White,#0033A0,#FFFFFF,TRUE
+8953,16,10,2011,Burlingame,Burlingame,,8-Player Division II,KSHSAA 8-Player Division II District 3,Purple,White,#4F2683,#FFFFFF,TRUE
+8954,16,10,2011,Goessel,Goessel,,8-Player Division II,KSHSAA 8-Player Division II District 3,Blue,White,#0033A0,#FFFFFF,TRUE
+8955,16,10,2011,Hartford,Hartford,,8-Player Division II,KSHSAA 8-Player Division II District 3,Red,Blue,#C8102E,#0033A0,TRUE
+8956,16,10,2011,Lebo,Lebo,,8-Player Division II,KSHSAA 8-Player Division II District 3,Red,White,#C8102E,#FFFFFF,TRUE
+8957,16,10,2011,Rural Vista (Hope/White City),Hope,,8-Player Division II,KSHSAA 8-Player Division II District 3,Orange,Black,#F26522,#111111,TRUE
+8958,16,10,2011,Wakefield,Wakefield,,8-Player Division II,KSHSAA 8-Player Division II District 3,Blue,White,#0033A0,#FFFFFF,TRUE
+8959,16,10,2011,Waverly,Waverly,,8-Player Division II,KSHSAA 8-Player Division II District 3,Orange,Black,#F26522,#111111,TRUE
+8960,16,10,2012,Axtell,Axtell,,8-Player Division II,KSHSAA 8-Player Division II District 4,Blue,Red,#0033A0,#C8102E,TRUE
+8961,16,10,2012,Frankfort,Frankfort,,8-Player Division II,KSHSAA 8-Player Division II District 4,Scarlet,Gray,#BB0000,#8A8D8F,TRUE
+8962,16,10,2012,Hanover,Hanover,,8-Player Division II,KSHSAA 8-Player Division II District 4,Red,Blue,#C8102E,#0033A0,TRUE
+8963,16,10,2012,Linn,Linn,,8-Player Division II,KSHSAA 8-Player Division II District 4,Black,White,#111111,#FFFFFF,TRUE
+8964,16,10,2012,Randolph-Blue Valley,Randolph,Tigers,8-Player Division II,KSHSAA 8-Player Division II District 4,Red,White,#C8102E,#FFFFFF,TRUE
+8965,16,10,2012,Troy,Troy,,8-Player Division II,KSHSAA 8-Player Division II District 4,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8966,16,10,2013,Jetmore-Hodgman County,Jetmore,,8-Player Division II,KSHSAA 8-Player Division II District 5,Red,Black,#C8102E,#111111,TRUE
+8967,16,10,2013,Kinsley,Kinsley,,8-Player Division II,KSHSAA 8-Player Division II District 5,Red,White,#C8102E,#FFFFFF,TRUE
+8968,16,10,2013,Macksville,Macksville,,8-Player Division II,KSHSAA 8-Player Division II District 5,Scarlet,Gray,#BB0000,#8A8D8F,TRUE
+8969,16,10,2013,Meade,Meade,,8-Player Division II,KSHSAA 8-Player Division II District 5,Purple,Silver,#4F2683,#A5ACAF,TRUE
+8970,16,10,2013,Minneola,Minneola,,8-Player Division II,KSHSAA 8-Player Division II District 5,Purple,Gold,#4F2683,#FFB81C,TRUE
+8971,16,10,2013,Pratt-Skyline,Pratt-Skyline,,8-Player Division II,KSHSAA 8-Player Division II District 5,Columbia Blue,White,#9BCBEB,#FFFFFF,TRUE
+8972,16,10,2014,Ellis,Ellis,,8-Player Division II,KSHSAA 8-Player Division II District 6,Orange,Black,#F26522,#111111,TRUE
+8973,16,10,2014,La Crosse,La Crosse,,8-Player Division II,KSHSAA 8-Player Division II District 6,Black,Gold,#111111,#FFB81C,TRUE
+8974,16,10,2014,Little River,Little River,,8-Player Division II,KSHSAA 8-Player Division II District 6,Red,White,#C8102E,#FFFFFF,TRUE
+8975,16,10,2014,Stafford,Stafford,,8-Player Division II,KSHSAA 8-Player Division II District 6,Red,Black,#C8102E,#111111,TRUE
+8976,16,10,2014,Sylvan-Lucas Unified,Sylvan Grove,,8-Player Division II,KSHSAA 8-Player Division II District 6,Red,Black,#C8102E,#111111,TRUE
+8977,16,10,2014,Victoria,Victoria,,8-Player Division II,KSHSAA 8-Player Division II District 6,Maroon,Gold,#6A1B2A,#FFB81C,TRUE
+8978,16,10,2015,Beloit-St. John’s/Tipton Catholic,Beloit,,8-Player Division II,KSHSAA 8-Player Division II District 7,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8979,16,10,2015,Downs-Lakeside,Downs,,8-Player Division II,KSHSAA 8-Player Division II District 7,Black,Silver,#111111,#A5ACAF,TRUE
+8980,16,10,2015,Kensington-Thunder Ridge,Kensington,,8-Player Division II,KSHSAA 8-Player Division II District 7,Blue,Silver,#0033A0,#A5ACAF,TRUE
+8981,16,10,2015,Osborne,Osborne,,8-Player Division II,KSHSAA 8-Player Division II District 7,Maroon,Gold,#6A1B2A,#FFB81C,TRUE
+8982,16,10,2015,Scandia-Pike Valley,Scandia,,8-Player Division II,KSHSAA 8-Player Division II District 7,Blue,Gold,#0033A0,#FFB81C,TRUE
+8983,16,10,2015,Stockton,Stockton,,8-Player Division II,KSHSAA 8-Player Division II District 7,Blue,White,#0033A0,#FFFFFF,TRUE
+8984,16,10,2016,Dighton,Dighton,,8-Player Division II,KSHSAA 8-Player Division II District 8,Orange,Black,#F26522,#111111,TRUE
+8985,16,10,2016,Ness City,Ness City,,8-Player Division II,KSHSAA 8-Player Division II District 8,Blue,White,#0033A0,#FFFFFF,TRUE
+8986,16,10,2016,Quinter,Quinter,,8-Player Division II,KSHSAA 8-Player Division II District 8,Red,White,#C8102E,#FFFFFF,TRUE
+8987,16,10,2016,Sharon Springs-Wallace County,Sharon Springs,,8-Player Division II,KSHSAA 8-Player Division II District 8,Royal Blue,White,#0033A0,#FFFFFF,TRUE
+8988,16,10,2016,St. Francis,St. Francis,,8-Player Division II,KSHSAA 8-Player Division II District 8,Green,Gold,#046A38,#FFB81C,TRUE
+8989,16,10,2016,Tribune-Greeley County,Tribune,,8-Player Division II,KSHSAA 8-Player Division II District 8,Red,White,#C8102E,#FFFFFF,TRUE

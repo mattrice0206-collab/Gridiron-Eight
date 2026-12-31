@@ -1,0 +1,34 @@
+﻿# Dependencies
+node_modules/
+
+# Logs and temporary files
+logs/
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+
+# Local save and user data
+Isolated-User-Data/
+user-data/
+saves/
+*.sav
+
+# Local backups
+*.bak
+*.before-isolation
+*.before-portable-patch
+
+# Operating system files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build output
+dist/
+out/
+release/

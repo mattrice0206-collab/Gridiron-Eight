@@ -1,0 +1,41 @@
+{
+  "name": "gridiron-eight-dynasty",
+  "productName": "Gridiron Eight Dynasty",
+  "version": "1.0.2",
+  "description": "Gridiron Eight: Dynasty desktop app",
+  "author": "Gridiron Eight",
+  "private": true,
+  "main": "desktop-shell/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.gridironeight.dynasty",
+    "files": [
+      "desktop-shell/**",
+      "recovered-runtime/**",
+      "game-assets/**",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "desktop-shell/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "artifactName": "Gridiron-Eight-Setup-${version}.${ext}"
+    },
+    "publish": {
+      "provider": "github",
+      "releaseType": "release"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "devDependencies": {
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0"
+  }
+}
