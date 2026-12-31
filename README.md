@@ -64,7 +64,3 @@ The game checks for updates when it starts.
 ## Licensing
 
 This code is open source and is allowed to be editable by anyone as long as no profit is made. Game Made by Matthew Rice of Matthew Rice Productions
-
-## Credits
-
-Built on Retro Bowl by New Star Games and TFM's Retro Bowl Ultimate. Third-party code, art, names and logos belong to their owners and are not covered by the licensing statement above.
